@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suman Malik | Journalist and Content Writer</title>
+<meta name="description" content="Portfolio of Suman Malik: journalism and mass communication postgraduate, content writer and AI data specialist from West Bengal, India. Writes on politics, international relations and football.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f7f4; --ink:#16202b; --muted:#556270; --rule:#16202b; --pitch:#1c6b45; --on-pitch:#fff; --tint:#e6ece6; --line:rgba(22,32,43,.18);
+  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#12181f; --ink:#e9eee9; --muted:#a2b0ba; --rule:#e9eee9; --pitch:#5cc08a; --on-pitch:#0b1410; --tint:#1b252e; --line:rgba(233,238,233,.2)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.65}
+a{color:var(--pitch);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--pitch);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+
+/* Masthead + sticky nav */
+.mast{border-bottom:6px double var(--rule);padding:1.5rem 0 1rem;text-align:center}
+.mast h1{font:900 clamp(2.8rem,10vw,6rem)/1 var(--sans);letter-spacing:-.03em;margin:0}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.25rem 1rem;border-top:1px solid var(--rule);margin-top:1rem;padding-top:.5rem;font:500 .9rem var(--sans);color:var(--muted)}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);font:500 .95rem var(--sans)}
+nav .wrap{display:flex;gap:.25rem 1.4rem;flex-wrap:wrap;justify-content:center;padding-top:.55rem;padding-bottom:.55rem}
+nav a{color:var(--ink);text-decoration:none;padding:.1rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
+nav a:hover,nav a.on{color:var(--pitch);border-color:var(--pitch)}
+
+/* Hero */
+.hero{display:grid;gap:2.5rem;padding:3rem 0;border-bottom:1px solid var(--rule)}
+.hero h2{font:900 clamp(2rem,5.4vw,3.4rem)/1.08 var(--sans);letter-spacing:-.025em;margin:0 0 1.2rem}
+.hero p{max-width:40rem;margin:0 0 1rem}
+.photo{margin:0;position:relative;width:min(15rem,70%)}
+.photo::before{content:"";position:absolute;inset:.9rem -.9rem -.9rem .9rem;background:var(--pitch);transition:inset .35s ease}
+.photo:hover::before{inset:.5rem -.5rem -.5rem .5rem}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--rule);background:var(--tint)}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{font:800 1rem var(--sans);padding:.75rem 1.25rem;border:2px solid var(--ink);color:var(--ink);text-decoration:none;display:inline-block;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.primary{background:var(--pitch);border-color:var(--pitch);color:var(--on-pitch)}
+.btn:not(.primary):hover{background:var(--ink);color:var(--paper)}
+
+/* Sections */
+section{padding:3rem 0;border-bottom:1px solid var(--rule)}
+section[hidden]{display:none}
+h3{font:900 1.7rem/1.2 var(--sans);letter-spacing:-.01em;margin:0 0 1.6rem;display:flex;align-items:center;gap:1rem}
+h3::after{content:"";flex:1;height:2px;background:var(--line)}
+.lede{max-width:40rem;margin:-.6rem 0 1.6rem;color:var(--muted)}
+
+/* Beats */
+.beats{display:grid;gap:1rem}
+.beat{border:2px solid var(--rule);padding:1.3rem;transition:transform .25s,box-shadow .25s}
+.beat:hover{transform:translate(-4px,-4px);box-shadow:6px 6px 0 var(--pitch)}
+.beat h4{font:900 1.25rem var(--sans);margin:0 0 .4rem}
+.beat p{margin:0;font-size:1rem;color:var(--muted)}
+
+/* Experience */
+.job{display:grid;gap:.15rem;padding:1.1rem 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job time{font:500 .9rem var(--sans);color:var(--muted)}
+.job h4{font:800 1.15rem/1.3 var(--sans);margin:0}
+.job p{margin:.2rem 0 0;color:var(--muted);font-size:1rem}
+.now{display:inline-block;font:800 .72rem var(--sans);background:var(--pitch);color:var(--on-pitch);padding:.1rem .45rem;margin-left:.5rem;vertical-align:middle}
+
+/* Education */
+.edu{display:grid;gap:1.2rem}
+.edu div{border-left:4px solid var(--pitch);padding-left:1rem}
+.edu strong{font-family:var(--sans)}
+.edu span{display:block;color:var(--muted);font-size:1rem}
+
+/* Skills */
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.chips li{background:var(--tint);padding:.45rem .9rem;font:500 .95rem var(--sans);transition:background .2s,color .2s}
+.chips li:hover{background:var(--pitch);color:var(--on-pitch)}
+
+/* Cards for certifications and projects */
+.cards{display:grid;gap:1rem}
+.card{display:block;border:2px solid var(--rule);padding:1.3rem;color:inherit;text-decoration:none;transition:transform .25s,box-shadow .25s}
+a.card:hover{transform:translate(-4px,-4px);box-shadow:6px 6px 0 var(--pitch)}
+.card h4{font:800 1.15rem/1.3 var(--sans);margin:0 0 .3rem}
+.card .meta{font:500 .88rem var(--sans);color:var(--muted);margin:0 0 .5rem}
+.card p{margin:0;font-size:1rem}
+
+/* Writing + contact */
+.blog{background:var(--tint);padding:1.6rem;border-left:6px solid var(--pitch)}
+.blog h4{font:900 1.3rem var(--sans);margin:0 0 .4rem}
+.blog p{margin:0 0 .8rem}
+.contact a.big{font:900 clamp(1.3rem,4.5vw,2.2rem)/1.2 var(--sans);word-break:break-word}
+.contact ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.4rem;font-family:var(--sans);font-weight:500}
+footer{padding:2rem 0 3rem;font:500 .9rem var(--sans);color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+.last{border-bottom:0}
+
+/* Entrance, only when JS runs */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .rv{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+
+@media (min-width:48rem){
+  .hero{grid-template-columns:1fr 16rem;align-items:center}
+  .photo{order:2;width:100%}
+  .beats{grid-template-columns:repeat(3,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .edu{grid-template-columns:repeat(3,1fr)}
+  .job{grid-template-columns:11rem 1fr;gap:0 1.5rem}
+  .job time{grid-row:span 2;padding-top:.2rem}
+}
+</style>
+<script>document.documentElement.className+=" js"</script>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <h1>Suman Malik</h1>
+    <div class="dateline">
+      <span>Journalism and Mass Communication</span>
+      <span>Uluberia, Howrah, West Bengal, India</span>
+      <span>Open to journalism and content roles</span>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections">
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#beats">Beats</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#certifications" data-opt="certifications">Certifications</a>
+    <a href="#projects" data-opt="projects">Projects</a>
+    <a href="#writing">Writing</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <div class="hero" id="about">
+    <div>
+      <h2>I write to inform, engage, and explain how the world connects.</h2>
+      <p>I'm a journalism postgraduate with a bachelor's in English Literature. I write in Bengali and English, and I'm drawn to politics, international relations, and football.</p>
+      <p>I've worked as a content writer, run my own football blog, and now help train AI systems as a data annotator and chatbot contributor. I'm looking for a newsroom or media team where careful research and clear storytelling matter.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:sm9150422@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/suman-malik10/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="Suman_Malik_Resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+    <figure class="photo">
+      <img src="photo.jpg" alt="Portrait of Suman Malik" width="234" height="301">
+    </figure>
+  </div>
+
+  <section id="beats" class="rv">
+    <h3>Beats</h3>
+    <div class="beats">
+      <div class="beat"><h4>Politics</h4><p>How decisions and public debate shape everyday life.</p></div>
+      <div class="beat"><h4>International relations</h4><p>Global events and their effect on society.</p></div>
+      <div class="beat"><h4>Football</h4><p>Match stories and the people behind the game, written on my own blog.</p></div>
+    </div>
+  </section>
+
+  <section id="experience" class="rv">
+    <h3>Experience</h3>
+    <div class="job">
+      <time>Aug 2026 to present</time>
+      <h4>Data Annotator <span class="now">Current</span></h4>
+      <p>Deccan AI Experts</p>
+    </div>
+    <div class="job">
+      <time>Nov 2025 to present</time>
+      <h4>AI Chatbot Contributor <span class="now">Current</span></h4>
+      <p>Productive Playhouse</p>
+    </div>
+    <div class="job">
+      <time>Aug 2025 to present</time>
+      <h4>Freelance AI Data Specialist <span class="now">Current</span></h4>
+      <p>Uber AI Solutions</p>
+    </div>
+    <div class="job">
+      <time>Mar to Jun 2025</time>
+      <h4>Content Writer Intern</h4>
+      <p>Pehchaan The Street School (NGO)</p>
+    </div>
+    <div class="job">
+      <time>Aug 2022 to Sep 2023</time>
+      <h4>Blogger and Writer</h4>
+      <p>One year of writing on my own football blog, Football Shots.</p>
+    </div>
+  </section>
+
+  <section id="education" class="rv">
+    <h3>Education</h3>
+    <div class="edu">
+      <div><strong>Rabindra Bharati University</strong>
+        <span>MA, Journalism and Mass Communication</span>
+        <span>2024 to 2026, grade A+</span></div>
+      <div><strong>University of Calcutta</strong>
+        <span>BA, English Literature</span>
+        <span>2021 to 2024</span></div>
+      <div><strong>WB Council of Higher Secondary Education</strong>
+        <span>Class 12, Science</span>
+        <span>2019 to 2021</span></div>
+    </div>
+  </section>
+
+  <section id="skills" class="rv">
+    <h3>Skills</h3>
+    <ul class="chips">
+      <li>Bengali (native)</li>
+      <li>English (professional)</li>
+      <li>Creative writing</li>
+      <li>Editing and proofreading</li>
+      <li>Research</li>
+      <li>Digital media</li>
+      <li>AI data annotation</li>
+      <li>Communication</li>
+    </ul>
+  </section>
+
+  <section id="certifications" class="rv" hidden>
+    <h3>Certifications</h3>
+    <div class="cards" id="cert-list"></div>
+  </section>
+
+  <section id="projects" class="rv" hidden>
+    <h3>Projects</h3>
+    <div class="cards" id="project-list"></div>
+  </section>
+
+  <section id="writing" class="rv">
+    <h3>Writing</h3>
+    <div class="blog">
+      <h4>Football Shots</h4>
+      <p>My football blog from 2022 and 2023, where I wrote about matches, players, and the stories around the game.</p>
+      <a href="https://footballshots10.blogspot.com" target="_blank" rel="noopener">Read the blog</a>
+    </div>
+  </section>
+
+  <section id="contact" class="rv contact last">
+    <h3>Contact</h3>
+    <p>Have a story, a role, or a project? Write to me.</p>
+    <a class="big" href="mailto:sm9150422@gmail.com">sm9150422@gmail.com</a>
+    <ul>
+      <li><a href="tel:+918910196174">+91 89101 96174</a></li>
+      <li><a href="https://www.linkedin.com/in/suman-malik10/" target="_blank" rel="noopener">linkedin.com/in/suman-malik10</a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Suman Malik</span>
+    <span>Uluberia, Howrah, West Bengal</span>
+  </div>
+</footer>
+
+<script>
+/* EDIT HERE: add your certifications and projects. A section stays hidden while its list is empty.
+   Certification: { title, issuer, date, url }   Project: { title, role, description, url }   (url is optional) */
+const CERTIFICATIONS = [];
+const PROJECTS = [];
+
+function fill(listId, items, build){
+  const box = document.getElementById(listId);
+  const sec = box.closest("section");
+  if(!items.length) return;
+  items.forEach(i => {
+    const el = document.createElement(i.url ? "a" : "div");
+    el.className = "card";
+    if(i.url){ el.href = i.url; el.target = "_blank"; el.rel = "noopener"; }
+    el.innerHTML = build(i);
+    box.appendChild(el);
+  });
+  sec.hidden = false;
+  document.querySelector('[data-opt="'+sec.id+'"]').hidden = false;
+}
+const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fill("cert-list", CERTIFICATIONS, c => `<h4>${esc(c.title)}</h4><p class="meta">${esc([c.issuer,c.date].filter(Boolean).join(", "))}</p>`);
+fill("project-list", PROJECTS, p => `<h4>${esc(p.title)}</h4><p class="meta">${esc(p.role)}</p><p>${esc(p.description)}</p>`);
+document.querySelectorAll("[data-opt]").forEach(a => { if(document.getElementById(a.dataset.opt).hidden) a.hidden = true; });
+
+/* Smooth reveal and active nav link */
+const rv = document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){
+  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.12});
+  rv.forEach(s => io.observe(s));
+  const links = [...document.querySelectorAll("nav a")];
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting) links.forEach(l => l.classList.toggle("on", l.getAttribute("href") === "#"+e.target.id));
+  }), {rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("main [id]").forEach(s => so.observe(s));
+} else { rv.forEach(s => s.classList.add("in")); }
+</script>
+</body>
+</html>
